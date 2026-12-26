@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<NccModel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <NumLevels_CreateModel>5</NumLevels_CreateModel>
+  <AngleStart_CreateModel>0</AngleStart_CreateModel>
+  <AngleExtent_CreateModel>360</AngleExtent_CreateModel>
+  <AngleStep_CreateModel>auto</AngleStep_CreateModel>
+  <Metric_CreateModel>use_polarity</Metric_CreateModel>
+  <AngleStart_FindModel>0</AngleStart_FindModel>
+  <AngleExtent_FindModel>360</AngleExtent_FindModel>
+  <MinScore_FindModel>0.5</MinScore_FindModel>
+  <NumMatches_FindModel>4</NumMatches_FindModel>
+  <MaxOverlap_FindModel>0.5</MaxOverlap_FindModel>
+  <SubPixel_FindModel>true</SubPixel_FindModel>
+  <NumLevels_FindModel>0</NumLevels_FindModel>
+</NccModel>

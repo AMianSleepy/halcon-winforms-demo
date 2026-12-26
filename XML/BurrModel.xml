@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<BurrModel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Width_Thre>10</Width_Thre>
+  <Height_Thre>10</Height_Thre>
+  <Area_Thre>100</Area_Thre>
+</BurrModel>

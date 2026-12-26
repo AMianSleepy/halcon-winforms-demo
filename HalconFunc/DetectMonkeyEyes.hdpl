@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="25.05.0.0">
+<library/>
+<procedure name="DetectMonkeyEyes">
+<interface>
+<io>
+<par name="Image" base_type="iconic" dimension="0"/>
+</io>
+<oo>
+<par name="RegionUnion" base_type="iconic" dimension="0"/>
+</oo>
+<oc>
+<par name="Area" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<c>* 阈值分割</c>
+<l>threshold (Image, Region, 130, 255)</l>
+<c></c>
+<c>* 填充</c>
+<l>fill_up (Region, RegionFillUp)</l>
+<c></c>
+<c>* 打散不连通的区域</c>
+<l>connection (RegionFillUp, ConnectedRegions)</l>
+<c></c>
+<c>* 筛选</c>
+<l>select_shape (ConnectedRegions, SelectedRegions, 'area', 'and', 800, 1000)</l>
+<c></c>
+<c>* 腐蚀</c>
+<l>erosion_circle (SelectedRegions, RegionErosion, 3.5)</l>
+<c>* 膨胀</c>
+<l>dilation_circle (RegionErosion, RegionDilation, 3.5)</l>
+<c></c>
+<c>* 合并</c>
+<l>union1 (RegionDilation, RegionUnion)</l>
+<c></c>
+<c>* 获取区域中心点和面积</c>
+<l>area_center (RegionUnion, Area, Row, Column)</l>
+<l>return ()</l>
+<l>return ()</l>
+</body>
+<docu id="DetectMonkeyEyes">
+<parameters>
+<parameter id="Area"/>
+<parameter id="Image"/>
+<parameter id="RegionUnion"/>
+</parameters>
+</docu>
+</procedure>
+</hdevelop>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="25.05.0.0">
+<library/>
+<procedure name="BurrDetection">
+<interface>
+<io>
+<par name="Image" base_type="iconic" dimension="0"/>
+</io>
+<oo>
+<par name="RegionOpening1" base_type="iconic" dimension="0"/>
+</oo>
+<oc>
+<par name="Area" base_type="ctrl" dimension="0"/>
+<par name="Width" base_type="ctrl" dimension="0"/>
+<par name="Height" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<c>* Blob分析（获取带缺陷的区域）</c>
+<l>binary_threshold (Image, Region, 'max_separability', 'dark', UsedThreshold)</l>
+<c>* 获取不带缺陷的区域</c>
+<l>opening_rectangle1 (Region, RegionOpening, 80, 80)</l>
+<c></c>
+<c>* 差分: 带缺陷的区域 - 不带缺陷的区域</c>
+<l>difference (Region, RegionOpening, RegionDifference)</l>
+<c></c>
+<c></c>
+<c>* 去杂质</c>
+<l>opening_circle (RegionDifference, RegionOpening1, 3.5)</l>
+<c></c>
+<c>* 特征分析</c>
+<c>*获取缺陷区域面积</c>
+<l>area_center (RegionOpening1, Area, Row, Column)</l>
+<l>region_features (RegionOpening1, 'width', Width)</l>
+<l>region_features (RegionOpening1, 'height', Height)</l>
+<l>return ()</l>
+</body>
+<docu id="BurrDetection">
+<parameters>
+<parameter id="Area"/>
+<parameter id="Height"/>
+<parameter id="Image"/>
+<parameter id="RegionOpening1"/>
+<parameter id="Width"/>
+</parameters>
+</docu>
+</procedure>
+</hdevelop>

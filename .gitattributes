@@ -1,0 +1,43 @@
+# Auto-detect text files and normalize line endings to LF in the repository
+* text=auto
+
+# C# source files
+*.cs text diff=csharp
+
+# Visual Studio solution, project, and MSBuild files (require CRLF)
+*.sln text eol=crlf
+*.csproj text eol=crlf
+*.props text eol=crlf
+*.targets text eol=crlf
+
+# XML, HDevelop sources, and .NET config/resource files
+*.xml text diff=xml
+*.hdev text diff=xml
+*.hdpl text diff=xml
+*.config text
+*.resx text
+*.settings text
+
+# Repository metadata and docs
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Binary files
+*.dll binary
+*.exe binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.bmp binary
+*.ico binary
+*.gif binary
+*.hobj binary
+*.reg binary
+*.hdict binary
+*.shm binary
+*.ncm binary
+*.nupkg binary
+*.snupkg binary
+*.msi binary
+*.cab binary

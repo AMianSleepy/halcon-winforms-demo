@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<ShapeModel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Size>6</Size>
+  <NumLevels_CreateModel>5</NumLevels_CreateModel>
+  <AngleStart_CreateModel>-3.14</AngleStart_CreateModel>
+  <AngleExtent_CreateModel>6.2</AngleExtent_CreateModel>
+  <AngleStep_CreateModel>auto</AngleStep_CreateModel>
+  <ScaleMin_CreateModel>0.7</ScaleMin_CreateModel>
+  <ScaleMax_CreateModel>1.3</ScaleMax_CreateModel>
+  <ScaleStep_CreateModel>auto</ScaleStep_CreateModel>
+  <Optimization_CreateModel>auto</Optimization_CreateModel>
+  <Metric_CreateModel>use_polarity</Metric_CreateModel>
+  <Contrast_CreateModel>30</Contrast_CreateModel>
+  <MinContrast_CreateModel>auto</MinContrast_CreateModel>
+  <AngleStart_FindModel>-3.14</AngleStart_FindModel>
+  <AngleExtent_FindModel>6.28</AngleExtent_FindModel>
+  <ScaleMin_FindModel>0.7</ScaleMin_FindModel>
+  <ScaleMax_FindModel>1.3</ScaleMax_FindModel>
+  <MinScore_FindModel>0.5</MinScore_FindModel>
+  <NumMatches_FindModel>1</NumMatches_FindModel>
+  <MaxOverlap_FindModel>0.5</MaxOverlap_FindModel>
+  <SubPixel_FindModel>least_squares</SubPixel_FindModel>
+  <NumLevels_FindModel>5</NumLevels_FindModel>
+  <Greediness_FindModel>0.5</Greediness_FindModel>
+</ShapeModel>
