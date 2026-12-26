@@ -166,9 +166,6 @@ halcon-winforms-demo/
 - 「毛刺检测」中的 `缺陷检测（方法调用）` 按钮目前为空实现，仅 `缺陷检测（Halcon引擎）` 可用。
 - 「猴子眼睛提取」页面的 `propertyGrid_DetectMonkeyEyes` 暂未绑定参数模型，算法返回的 `Area` 数值未在界面展示。
 - `NccModel` 中 `AngleExtent_CreateModel` / `AngleExtent_FindModel` 默认值为 `360`（角度制），而 HALCON 的 `CreateNccModel` / `FindNccModel` 期望**弧度制**（如 `6.28`）。
-- 「形状匹配」在未先执行 `修改模板（掩膜）` 生成 `image/paint_region_final.reg` 的情况下，直接点击 `模板匹配` 会因文件缺失报错。
-- `ShapeModel` 定义了缩放相关参数，但代码调用的是非缩放版 `CreateShapeModel` / `FindShapeModel`，缩放参数未实际生效。
-- `XML/ShapeModel.xml`、`XML/NccModel.xml` 中个别默认值与 C# 模型类默认值存在轻微差异（如 `6.2` vs `6.28`、`4` vs `1`）。
 - 部分历史参考文件（`HalconFunc/DetectMonkeyEyes.cs`、`HalconFunc/hdev.hdev`、`HWindow_Tool/Program.cs`、`HWindow_Tool/SupportROIModel/`）暂保留在仓库中作为学习参考，未参与主程序核心调用。
 - 运行 `模板匹配` 等功能时会在程序目录创建 `image/` 并写入临时模板与掩膜文件；`.gitignore` 已配置忽略 `image/*`（仅保留 `image/icon/`）。
 
