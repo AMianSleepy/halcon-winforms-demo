@@ -87,7 +87,7 @@ halcon-winforms-demo/
 
 因版权合规要求，本仓库**不包含**任何 MVTec HALCON 官方示例图片及运行时裁剪生成的模板/掩膜文件（`monkey.png`、`fin1.png`、`printer_chip_01.png`、`ModelImage.bmp`、`NccModelImage.bmp`、`ModelImage.hobj`、`paint_region_final.reg` 等）。
 
-运行示例时，请直接通过界面 `加载图像` 选择本机 `%HALCONROOT%\images\` 下的以下图片（或使用自备测试图片）：
+运行示例时，请直接通过界面 `加载图像` 选择本机 `%HALCONIMAGES%`（通常为 `%HALCONEXAMPLES%\images\`，例如 `%HALCONROOT%\examples\images\`）目录下的以下图片（可按文件名搜索，或使用自备测试图片）：
 
 - `monkey.png`（适用于「猴子眼睛提取」）
 - `fin1.png`（适用于「毛刺检测」）
