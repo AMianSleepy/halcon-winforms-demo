@@ -181,4 +181,4 @@ halcon-winforms-demo/
   - `Model/` 下的视图/ROI 类及 `Common/HalconTool.cs` 衍生自 MVTec `ViewROI` 与 HDevelop 标准导出示例。
   - 上述文件**均不适用本仓库 MIT 协议**，二次分发请遵守各自原始许可条款。
 - **`ReaLTaiizor 3.8.1.3`**：通过 NuGet 引入的 WinForms 主题控件库（[MIT License](https://github.com/Taiizor/ReaLTaiizor)）。
-- **`image/icon/`**：4 个 PNG 选项卡图标仅作界面装饰素材（已内嵌于 `WinForms_union_Halcon/FrmMain.resx`），如二次分发请自行核实图标来源与授权。
+- **`image/icon/`**：4 个 PNG 选项卡图标来源于 [iconfont（阿里巴巴矢量图标库）](https://www.iconfont.cn/)，仅作界面装饰素材（已内嵌于 `WinForms_union_Halcon/FrmMain.resx`），不适用本仓库 MIT 协议；二次分发请遵守原图标作者及平台使用条款。
